@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Chain_of_Responsibility_Visitor/Chain_of_Responsibility_Visitor.vcxproj" />
+</Solution>
